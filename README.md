@@ -1,4 +1,4 @@
-# @appneural/plugin-geo
+# @appneural/cli-plugin-geo
 
 plugin-geo plugin for APPNEURAL CLI
 
